@@ -1,0 +1,85 @@
+Place,First,Last,City,State,Age,Division,Time
+1,Eric,Langdon,Millbrook,NY,37,M,8:32:31
+2,Brian,Wyland,Haleiwa,HI,37,M,9:01:18
+3,Whitney,Dancaster,Punta Gorda,FL,36,F,9:52:35
+4,Brandon,Hurst,Frisco,TX,39,M,10:08:30
+5,Kevin,May,Fort Myers,FL,39,M,10:11:23
+6,Cynthia,Robbs,Chesterfield,VA,54,F,10:38:57
+7,Matt,Krauss,Macon,GA,39,M,10:56:38
+8,Brandon,Kambach,Jacksonville,FL,51,M,11:11:03
+9,Lisaann,Cramer,Chillicothe,OH,37,F,11:12:51
+10,Johnny,Daniels,Oak Ridge,TN,41,M,11:15:01
+11,Sam,Rainer,Bradenton,FL,44,M,11:17:04
+12,Steve,Clavel,Bluffton,SC,57,M,11:17:22
+13,Jesus,Bravo,Rockledge,FL,26,M,11:22:34
+14,Doug,Bush,Davenport,FL,45,M,11:36:11
+15,Kate,Martin,Denver,PA,42,F,11:36:43
+16,Paul,Reynolds,Westbrookville,NY,49,M,11:36:45
+17,Matthew,Seluk,Fort Myers,FL,46,M,11:37:14
+18,Ross,Putman,Dekalb Jct,NY,43,M,11:38:59
+19,Casey,Burt,Atlanta,GA,43,M,11:39:01
+20,Drew,Burkhalter,Avondale Estates,GA,38,M,11:46:48
+21,Joshua,Lyons,Longwood,FL,30,M,11:49:43
+22,Erick,Alldredge,Jacksonville,FL,31,M,11:50:15
+23,Richard,Hisrich,Saint Augustine,FL,46,M,11:54:18
+24,Angelina,Borisov,Morristown,TN,53,F,11:55:46
+25,Christian,Mills,Saint Petersburg,FL,44,M,12:00:46
+26,Don,Goins,Coalfield,TN,54,M,12:02:02
+27,Bryana,Allen,Lutz,FL,39,F,12:08:34
+28,Doug,Lacombe,Satellite Beach,FL,45,M,12:09:05
+29,Michelle,Barrick,Cape coral,FL,61,F,12:13:42
+30,Amber,Orman,Orlando,FL,41,F,12:15:55
+31,Lynn,Dougherty,Houston,PA,51,F,12:20:56
+32,Brian,Williams,Germantown,TN,52,M,12:22:44
+33,Jj,Sparling,Bluffton,SC,25,F,12:25:56
+34,Kris,Delay,Statham,GA,44,M,12:32:54
+35,Steven,China,Jasper,GA,63,M,12:46:05
+36,Khristine,Zimmermann,Temple Terrace,FL,40,F,12:49:45
+37,Brian,Cathey,Middleburg,FL,32,M,12:50:37
+38,Matt,Turner,Villarica,GA,37,M,12:50:38
+39,Jarrod,Schutte,Bartow,FL,37,M,12:57:44
+40,Tori,Larsen,Land O Lakes,FL,31,F,12:59:56
+41,Zac,Nottingham,Tallahassee,FL,44,M,13:03:43
+42,Angela,Hood,Smyrna,GA,32,F,13:04:33
+43,Julia,Lipeles,Jasper,TN,50,F,13:19:04
+44,Marshall,Higdon,Lilburn,GA,39,M,13:19:19
+45,Renee,Gould,Stuart,FL,61,F,13:21:00
+46,Gregory,Ryan,Orlando,FL,36,M,13:30:32
+47,Stephanie,Solla,West Berlin,VT,33,F,13:37:15
+48,Sirirat,Kinkaid,Newnan,GA,44,F,13:39:45
+49,Juan Camilo,Arango,Minneola,FL,25,M,13:40:57
+50,Ian,Macdonald,Stuart,FL,38,M,13:41:33
+51,Lily,Keller,Weston,FL,43,F,13:45:50
+52,Donna,Loparo,Winter Springs,FL,58,F,13:45:59
+53,Viron,Lynch,Sarasota,FL,60,M,13:48:45
+54,Brent,Okeefe,Chattanooga,TN,45,M,13:49:37
+55,Michael,Falvella,Rockledge,FL,36,M,13:50:08
+56,Bradley,Franks,Lake City,FL,36,M,13:50:47
+57,Silvana,Ceron,Belleville,NJ,51,F,13:58:57
+58,Susana,Parathath,Caldwell,NJ,46,F,14:00:23
+59,Trew,Sterling,Miami Beach,FL,37,M,14:00:33
+60,Trish,Cook,Lake Mary,FL,41,F,14:05:10
+61,Russ,Flowers,Tifton,GA,46,M,14:05:22
+62,Joseph,Salcedo,West Palm Beach,FL,28,M,14:09:23
+63,Paul,Rollins,Oviedo,FL,54,M,14:14:38
+64,Tim,Longest,Winter Garden,FL,45,M,14:20:16
+65,Edward,Leno,Winchester,VA,57,M,14:29:53
+66,Scott,Whitlow,Orlando,FL,28,M,14:31:46
+67,Stephanie,Felber,Elgin,IL,61,F,14:31:55
+68,Bob,Paulson,Lake Villa,IL,65,M,14:44:38
+69,Jennifer,Nappilanutter,Lunenburg,MA,49,F,14:46:12
+70,Alison,Baker,Palm Beach Gardens,FL,46,F,14:47:26
+71,William,Dozier,Hilliard,FL,52,M,14:48:17
+72,Kenneth,Blanton III,Vero Beach,FL,49,M,14:50:03
+73,Katherine,Clemente,Orlando,FL,40,F,14:50:59
+74,Fernando,Rojas,Miami,FL,54,M,14:51:08
+75,Rolando,Dixon,Forsyth,GA,39,M,14:51:52
+76,Adam,Brandon,Jacksonville,FL,42,M,15:01:09
+77,David,Buning,Winter Park,FL,50,M,15:06:03
+78,Richard,Wells,Cairo,GA,47,M,15:09:43
+79,Jennifer,Isley,DeBary,FL,52,F,15:16:17
+80,Shari,Sipka,Orlando,FL,42,F,15:16:26
+81,Melissa,Gabriel,Lula,GA,44,F,15:21:44
+82,Kelly,Stoner Baker,Woodstock,GA,54,F,15:21:52
+83,Sonja,Sturman,Merritt Island,FL,48,F,15:30:31
+84,April,Corey,Diamondhead,MS,51,F,15:30:36
